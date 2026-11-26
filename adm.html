@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adm | ODS 4 - Educação de Qualidade</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container cabecalho-conteudo">
+            <div class="marca">
+                <span class="selo-ods">ODS 4</span>
+                <div>
+                    <h1>Educação de Qualidade</h1>
+                    <p class="subtitulo-marca">Agenda 2030 para o Desenvolvimento Sustentável</p>
+                </div>
+            </div>
+            <nav aria-label="Menu principal">
+                <ul class="menu">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="index.html#metas">Metas</a></li>
+                    <li><a href="index.html#acoes">Como Contribuir</a></li>
+                    <li><a href="adm.html" class="botao-adm ativo">Adm</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="secao container">
+        <section class="painel-adm" aria-labelledby="titulo-adm">
+            <div class="cabecalho-painel">
+                <h2 id="titulo-adm" class="titulo-secao">Administração de Usuários – Rede ODS 4</h2>
+                <p>Cadastre educadores, voluntários e estudantes apoiadores da Educação de Qualidade.</p>
+            </div>
+
+            <!-- Formulário de Cadastro -->
+            <form id="formCadastro" class="caixa-formulario" novalidate>
+                <h3>Novo Cadastro</h3>
+
+                <div class="grupo-campos">
+                    <div class="campo">
+                        <label for="nomeUsuario">Nome do usuário</label>
+                        <input
+                            type="text"
+                            id="nomeUsuario"
+                            name="nomeUsuario"
+                            placeholder="Ex.: Ana Paula Silva"
+                            required
+                        >
+                    </div>
+
+                    <div class="campo">
+                        <label for="emailUsuario">E-mail</label>
+                        <input
+                            type="email"
+                            id="emailUsuario"
+                            name="emailUsuario"
+                            placeholder="Ex.: anasilva@utfpr.edu.br"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <p id="mensagemFeedback" class="feedback" role="status" aria-live="polite"></p>
+
+                <div class="acoes-formulario">
+                    <button type="submit" id="btnCadastrar" class="btn btn-primario">Cadastrar</button>
+                    <button type="button" id="btnLimpar" class="btn btn-secundario">Limpar Campos</button>
+                </div>
+            </form>
+
+            <!-- Área da Lista e Pesquisa (logo abaixo do formulário) -->
+            <div class="caixa-lista">
+                <div class="topo-lista">
+                    <h3>Usuários Cadastrados</h3>
+                    <button type="button" id="btnExcluirTodos" class="btn btn-perigo">Excluir Todos</button>
+                </div>
+
+                <!-- Barra de Pesquisa por Campo do Formulário -->
+                <div class="barra-pesquisa">
+                    <div class="campo-pesquisa-select">
+                        <label for="campoPesquisa">Pesquisar por:</label>
+                        <select id="campoPesquisa">
+                            <option value="nome">Nome do usuário</option>
+                            <option value="email">E-mail</option>
+                        </select>
+                    </div>
+
+                    <div class="campo-pesquisa-input">
+                        <label for="termoPesquisa">Termo de busca:</label>
+                        <input
+                            type="text"
+                            id="termoPesquisa"
+                            placeholder="Digite para filtrar os itens da lista..."
+                        >
+                    </div>
+
+                    <div class="acoes-pesquisa">
+                        <button type="button" id="btnPesquisar" class="btn btn-primario">Pesquisar</button>
+                        <button type="button" id="btnLimparPesquisa" class="btn btn-secundario">Mostrar Todos</button>
+                    </div>
+                </div>
+
+                <!-- Lista não ordenada exigida na especificação -->
+                <ul id="listaUsuarios" class="lista-usuarios"></ul>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container rodape-conteudo">
+            <p><strong>ODS 4 – Educação de Qualidade</strong> • Projeto Prático de Programação Web Front-end (UTFPR)</p>
+            <p>Desenvolvido com HTML5, CSS3 e JavaScript puro.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
